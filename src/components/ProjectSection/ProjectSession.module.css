@@ -1,0 +1,17 @@
+.section {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}

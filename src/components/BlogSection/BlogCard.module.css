@@ -1,0 +1,23 @@
+.card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(187, 225, 250, 0.25);
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+span {
+  font-size: 18px;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}

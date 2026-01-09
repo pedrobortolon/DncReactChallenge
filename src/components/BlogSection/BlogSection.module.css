@@ -1,0 +1,12 @@
+.container {
+  padding: 3rem 1rem;
+  max-width: var(--container-width);
+  background-color: var(--color-light);
+  margin: 0 auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}

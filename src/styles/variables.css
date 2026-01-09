@@ -1,0 +1,10 @@
+:root {
+  --font-main: 'Heebo', sans-serif;
+
+  --color-red: #ff6464;
+  --color-dark: #21243d;
+  --color-light: #edf7fa;
+  --color-gray: #e0e0e0;
+
+  --container-width: 1152px;
+}
